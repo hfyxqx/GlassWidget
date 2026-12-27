@@ -17,6 +17,16 @@
 - 任务栏透明在 Windows 11（build 22000+）效果最佳，依赖系统内部 XAML 诊断接口，系统大版本更新后可能失效
 - 显卡模式切换仅适用于支持的双显卡机型，不支持时会提示并取消
 
+## 实测环境
+
+以下为开发与实机验证环境（其他 Windows 10 / 11 64 位机器也可使用，缺少对应硬件或系统能力时会降级或提示）：
+
+- 机型：机械革命 翼龙15 Pro（MECHREVO Yilong15Pro Series GM5HG7A）
+- 系统：Windows 11 专业版 23H2（Build 22631）
+- 处理器 / 核显：AMD Ryzen 7 8845H（Radeon 780M Graphics）
+- 独立显卡：NVIDIA GeForce RTX 4070 Laptop GPU
+- 屏幕：2560×1600，缩放 175%
+
 ## 目录结构
 
 ```
