@@ -1,0 +1,19 @@
+# Rust 构建产物
+source/rust/target/
+source/setup/target/
+
+# MSVC 构建产物
+source/ft_taskbar/*.obj
+source/ft_taskbar.dll
+source/ft_taskbar.exp
+source/ft_taskbar.lib
+source/ft_taskbar/*.res
+
+# 本地编译生成的可执行文件
+source/玻璃小组件.exe
+installer/setup.exe
+*.pdb
+*.ilk
+
+# 本机 AI 工具缓存
+.qoder/

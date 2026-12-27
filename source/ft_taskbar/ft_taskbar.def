@@ -1,0 +1,4 @@
+LIBRARY ft_taskbar
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE
